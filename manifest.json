@@ -1,0 +1,12 @@
+
+{
+  "name": "Worldly - Exploration Map",
+  "short_name": "Worldly",
+  "description": "Your personal fog-of-war travel map",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17221e",
+  "theme_color": "#17221e"
+}

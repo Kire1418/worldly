@@ -1,0 +1,96 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #17221e;
+  color: #f1f3ed;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+header {
+  padding: 22px 18px 12px;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 5px;
+  font-size: 25px;
+}
+
+header p {
+  color: #9eafa3;
+  margin-top: 6px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 18px 8px;
+  text-align: center;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.stats strong {
+  font-size: 23px;
+  color: #a6d6ae;
+}
+
+.stats span {
+  font-size: 12px;
+  color: #aab8ad;
+}
+
+#map {
+  height: 58vh;
+  min-height: 350px;
+  width: 100%;
+  background: #26352e;
+}
+
+.controls {
+  padding: 22px;
+  text-align: center;
+}
+
+.upload-button {
+  display: block;
+  padding: 17px;
+  background: #a6d6ae;
+  color: #17221e;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#photoInput {
+  display: none;
+}
+
+#status {
+  color: #aab8ad;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.leaflet-popup-content {
+  color: #17221e;
+}
+
+@media (min-width: 700px) {
+  main {
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  #map {
+    height: 65vh;
+  }
+}

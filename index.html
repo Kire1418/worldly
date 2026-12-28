@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17221e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <title>Worldly</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+  <header>
+    <h1>WORLDLY</h1>
+    <p>Your world. Your discoveries.</p>
+  </header>
+
+  <main>
+    <div class="stats">
+      <div>
+        <strong id="photoCount">0</strong>
+        <span>Photos</span>
+      </div>
+      <div>
+        <strong id="locationCount">0</strong>
+        <span>Locations</span>
+      </div>
+      <div>
+        <strong id="exploredArea">0</strong>
+        <span>Explored km²</span>
+      </div>
+    </div>
+
+    <div id="map"></div>
+
+    <section class="controls">
+      <label for="photoInput" class="upload-button">
+        + Import Photos
+      </label>
+
+      <input
+        type="file"
+        id="photoInput"
+        accept="image/*"
+        multiple
+      >
+
+      <p id="status">Import photos to begin exploring.</p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
